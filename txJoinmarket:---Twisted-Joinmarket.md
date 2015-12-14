@@ -2,7 +2,7 @@
 
 ## Introduction
 
-**Warning: This is Alpha code.  While it appears to be working, the author is a notorious cowboy who often leaves a trail of broken software in his wake.**
+**Warning: This is Alpha code.  While it appears to be working, the author is a notorious cowboy.**
 
 First, the name: Many projects which are built on [```Twisted```](https://twistedmatrix.com/trac/) use the ```tx``` prefix to indicate.  ```txJoinmarket``` uses Twisted, treq and txsocksx.
 
