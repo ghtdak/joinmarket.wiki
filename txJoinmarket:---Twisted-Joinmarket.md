@@ -1,5 +1,4 @@
-# txJoinmarket
-# Joinmarket on Twisted
+# txJoinmarket - Joinmarket on Twisted
 
 ## Introduction
 
