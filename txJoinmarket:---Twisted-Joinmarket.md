@@ -2,9 +2,11 @@
 
 ## Introduction
 
+**Warning: This is Alpha code.  While it appears to be working, the author is a notorious cowboy who often leaves a trail of broken software in his wake.**
+
 First, the name: Many projects which are built on [```Twisted```](https://twistedmatrix.com/trac/) use the ```tx``` prefix to indicate.  ```txJoinmarket``` uses Twisted, treq and txsocksx.
 
-Why this refactoring of Joinmarket into txJoinmarket.  First is the belief that threads are bad... and they really are. Of course, I love hardware and the wonderful things we can do with parallelism and I even enjoy playing around with the mechanisms of threading (atomics, spin locks, transactional memory)... but for everyday use, threads are a disaster. I recommend Glyph's [Unyielding article](https://glyph.twistedmatrix.com/2014/02/unyielding.html).
+Why this refactoring of ```Joinmarket``` into ```txJoinmarket```.  First is the belief that threads are bad... (they really are). I love hardware and the wonderful things we can do with parallelism and I even enjoy playing around with the mechanisms of threading (atomics, spin locks, transactional memory)... but for everyday use, threads are a disaster. I recommend Glyph's [Unyielding article](https://glyph.twistedmatrix.com/2014/02/unyielding.html) for a full explanation.
 
 ## Asynchronous
 Asynchronous programming can be difficult to grasp at first, but one quickly comes to appreciate the power and elegance of the approach.  Async on Python is truly amazing as one can write code in a mostly linear style.  Google "twisted inlinecallbacks" and there's plenty of results. (one can start [here](http://hackedbellini.org/development/writing-asynchronous-python-code-with-twisted-using-inlinecallbacks/))
