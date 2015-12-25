@@ -1,10 +1,10 @@
-# [txJoinmarket](https://github.com/ghtdak/joinmarket/tree/txjoinmarket) - Joinmarket on Twisted
+# [txJoinmarket](https://github.com/ghtdak/joinmarket) - Joinmarket on Twisted
 
 ## Introduction
 
 **Warning: This is Alpha code.  While it appears to be working, the author is a notorious cowboy.**
 
-All txJoinmarket activity is currently on [@ghtdak's](https://github.com/ghtdak) [txjoinmarket branch](https://github.com/ghtdak/joinmarket/tree/txjoinmarket)
+All txJoinmarket activity is currently on [@ghtdak's](https://github.com/ghtdak) [txjoinmarket branch](https://github.com/ghtdak/joinmarket)
 
 First, the name: Many projects which are built on [```Twisted```](https://twistedmatrix.com/trac/) use the `tx` prefix to indicate.  `txJoinmarket` uses `Twisted`, `treq` and `txsocksx`.
 
