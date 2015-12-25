@@ -1,8 +1,10 @@
-# txJoinmarket - Joinmarket on Twisted
+# [txJoinmarket](https://github.com/ghtdak/joinmarket/tree/txjoinmarket) - Joinmarket on Twisted
 
 ## Introduction
 
 **Warning: This is Alpha code.  While it appears to be working, the author is a notorious cowboy.**
+
+All txJoinmarket activity is currently on [@ghtdak's](https://github.com/ghtdak) [txjoinmarket branch](https://github.com/ghtdak/joinmarket/tree/txjoinmarket)
 
 First, the name: Many projects which are built on [```Twisted```](https://twistedmatrix.com/trac/) use the `tx` prefix to indicate.  `txJoinmarket` uses `Twisted`, `treq` and `txsocksx`.
 
@@ -33,4 +35,15 @@ Multicast capability has been introduced for local communications.  In the past,
 ## Software Architecture
 ### Multiple Maker / Taker / Observers
 Finally, there was some general housekeeping. The use of global variables for dynamic state has been eliminated allowing multiple Maker / Taker / Observer objects to live in the same process.  This is generally useful as well as being great for testing.
+
+### Refactoring
+Major changes to the project's software organization were undertaken both to be consistent with `Twisted` as well as a general upgrade.  The files themselves follow [Exarkun's filesystem structure recommendations](http://as.ynchrono.us/2007/12/filesystem-structure-of-python-project_21.html).  Other specific tricks and code were borrowed from `Twisted` including mechanisms to manage paths.
+
+Many changes to the core objects have taken place.  
+* Increased use of interface by inheritance and significantly minimized use of function pointer passing
+* Preference for `Deferred` where applicable
+* Removal of all threads.  The code can run with 15+ Joinmarket peers in a single thread
+
+
+
 
